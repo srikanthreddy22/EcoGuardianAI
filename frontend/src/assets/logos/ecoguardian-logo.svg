@@ -1,0 +1,25 @@
+<svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ecoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B5E20" />
+      <stop offset="100%" stop-color="#00897B" />
+    </linearGradient>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4FC3F7" />
+      <stop offset="100%" stop-color="#00897B" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Modern Flat Globe -->
+  <circle cx="50" cy="50" r="48" fill="url(#skyGradient)" fill-opacity="0.1" />
+  <circle cx="50" cy="50" r="48" stroke="url(#ecoGradient)" stroke-width="3" />
+  
+  <!-- Leaf Overlay -->
+  <path d="M50 15 C50 15 20 45 20 68 C20 82 33 92 50 92 C67 92 80 82 80 68 C80 45 50 15 50 15Z" fill="url(#ecoGradient)" />
+  
+  <!-- Leaf Vein -->
+  <path d="M50 15 V92" stroke="white" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round" />
+  <path d="M50 40 Q65 45 72 60" stroke="white" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" />
+  <path d="M50 55 Q35 60 28 75" stroke="white" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" />
+  
+</svg>

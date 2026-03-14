@@ -1,0 +1,22 @@
+export const indianCities = [
+  "Delhi",
+  "Mumbai",
+  "Chennai",
+  "Hyderabad",
+  "Bangalore",
+  "Kolkata",
+  "Ahmedabad",
+  "Pune",
+  "Jaipur",
+  "Lucknow",
+  "Kanpur",
+  "Ghaziabad",
+  "Noida",
+  "Patna",
+  "Indore",
+  "Bhopal",
+  "Visakhapatnam",
+  "Surat",
+  "Nagpur",
+  "Coimbatore"
+];
