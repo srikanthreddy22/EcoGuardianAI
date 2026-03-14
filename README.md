@@ -1,6 +1,8 @@
 # 🌍 ECOGUARDIAN AI
 ### *The Future of Smart-City Environmental Intelligence*
 
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/srikanthreddy22/EcoGuardianAI)
+
 ![EcoGuardian Mockup](https://raw.githubusercontent.com/srikanth-05/Eco-Guardian/main/mockup.png) <!-- Placeholder for landing image -->
 
 **ECOGUARDIAN AI** is a premium, full-stack environmental monitoring and pollution prediction platform. It empowers citizens and city planners with real-time air quality insights, AI-driven forecasting, and health-optimized navigation.
